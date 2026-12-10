@@ -16,7 +16,7 @@ The app fetches:
 ```powershell
 $env:GITHUB_TOKEN = "ghp_..."          # once per window, repo scope
 & C:\Users\Rome\rome-tools\publish\publish-release.ps1 `
-    -Version 1.9.2 `
+    -Version 2.0.1 `
     -Headline "Faster scans" `
     -Notes "Scans finish sooner","Source list keeps your order","Italian translation fixed"
 ```
