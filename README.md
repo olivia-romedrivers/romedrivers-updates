@@ -16,7 +16,7 @@ The app fetches:
 ```powershell
 $env:GITHUB_TOKEN = "ghp_..."          # once per window, repo scope
 & C:\Users\Rome\rome-tools\publish\publish-release.ps1 `
-    -Version 2.0.6 `
+    -Version 2.0.7 `
     -Headline "Faster scans" `
     -Notes "Scans finish sooner","Source list keeps your order","Italian translation fixed"
 ```
@@ -44,4 +44,4 @@ pushes both files to `main`.
 - Never reuse a version number.
 - `sha256` in the manifest must match the uploaded exe or the app refuses the update.
 - Keep `update.json` small: one line, no trailing newline needed.
-| [RELEASE-2.0.6.md](./RELEASE-2.0.6.md) | the notes for the current release |
+| [RELEASE-2.0.7.md](./RELEASE-2.0.7.md) | the notes for the current release |
