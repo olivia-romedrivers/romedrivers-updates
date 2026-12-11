@@ -44,4 +44,4 @@ pushes both files to `main`.
 - Never reuse a version number.
 - `sha256` in the manifest must match the uploaded exe or the app refuses the update.
 - Keep `update.json` small: one line, no trailing newline needed.
-| [RELEASE-2.0.6.md](./RELEASE-2.0.5.md) | the notes for the current release |
+| [RELEASE-2.0.6.md](./RELEASE-2.0.6.md) | the notes for the current release |
