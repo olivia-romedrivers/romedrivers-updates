@@ -16,7 +16,7 @@ The app fetches:
 ```powershell
 $env:GITHUB_TOKEN = "ghp_..."          # once per window, repo scope
 & C:\Users\Rome\rome-tools\publish\publish-release.ps1 `
-    -Version 2.0.5 `
+    -Version 2.0.6 `
     -Headline "Faster scans" `
     -Notes "Scans finish sooner","Source list keeps your order","Italian translation fixed"
 ```
@@ -30,11 +30,12 @@ pushes both files to `main`.
 
 ## What the customer sees
 
-1. The app polls this manifest quietly on launch.
-2. Newer version found → green dot on the **Upgrade** tab, and *Settings → Version Update*
-   offers **Update now**.
-3. **Update now** downloads the exe, checks the sha256 against the manifest, swaps it,
-   reopens the app.
+1. The app polls this manifest quietly on launch, then every **fifteen minutes** while
+   it stays open. Nobody has to close and reopen to be told.
+2. Newer version found → an **Update now** strip pinned above the logo, an *Update available*
+   notice on the rail, and the offer dialog. All of it lands on a running window.
+3. Pressing the strip (or the dialog's button) downloads the exe, checks the sha256 against
+   the manifest, swaps it, reopens the app.
 4. The **What's New** popup opens by itself with the notes of that release, once per version,
    then files them under Version history forever.
 
@@ -43,4 +44,4 @@ pushes both files to `main`.
 - Never reuse a version number.
 - `sha256` in the manifest must match the uploaded exe or the app refuses the update.
 - Keep `update.json` small: one line, no trailing newline needed.
-| [RELEASE-2.0.5.md](./RELEASE-2.0.5.md) | the notes for the current release |
+| [RELEASE-2.0.6.md](./RELEASE-2.0.5.md) | the notes for the current release |
